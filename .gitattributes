@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Keep the approved mod payload byte-identical on checkout.
+source/EDGEtube/** -text whitespace=cr-at-eol
+*.png binary
+*.zip binary
+*.node binary

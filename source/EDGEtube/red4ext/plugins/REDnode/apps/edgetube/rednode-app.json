@@ -1,0 +1,16 @@
+{
+  "id": "edgetube",
+  "name": "EDGEtube",
+  "version": "1.0(a)",
+  "description": "Search regular YouTube, play audio-only streams and manage a queue in game. Uses REDnode's embedded Chromium audio.",
+  "entry": "index.html",
+  "kind": "window",
+  "service": "service.mjs",
+  "width": 510,
+  "height": 566,
+  "anchor": "center",
+  "open": true,
+  "requires": {
+    "rednode": ">=0.98.1"
+  }
+}
